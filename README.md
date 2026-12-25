@@ -2,15 +2,15 @@
 
 ## Cel
 
-Ten mały projekt ma na celu zbadanie jak zachowywały się te trzy waluty w okresie od od 2 stycznia do 14 grudnia 2026 r. Pytanie badawcze: która waluta (EUR, USD, CHF) była w 2026 roku najbardziej zmienna względem złotego.
+Ten projekt ma na celu zbadanie jak zachowywały się te trzy waluty w okresie od 2 stycznia do 14 grudnia 2026 r. Pytanie badawcze: która waluta (EUR, USD, CHF) była w 2026 roku najbardziej zmienna względem złotego?
 
 ## Forma
 
-Całe przedsięwzięcie zostało stworzone przy użyciu Pythona w postaci nootebooku Jupyter.
+Całe przedsięwzięcie zostało stworzone przy użyciu Pythona w postaci notebooku Jupyter.
 
 ## Dane
 
-Dane tu wykorzystane zostały zebrane przez Narodowy Bank Polski. Pobrane zostały dzięki ogólnie dostępnemu api przez stronę [https://api.nbp.pl/](https://api.nbp.pl/). Użyta została Tabela A, która zawiera kursy średnie głównych walut publikowane w dni robocze.
+Dane tu wykorzystane zostały zebrane przez Narodowy Bank Polski. Pobrane zostały dzięki ogólnie dostępnemu API przez stronę [https://api.nbp.pl/](https://api.nbp.pl/). Użyta została Tabela A, która zawiera kursy średnie głównych walut publikowane w dni robocze.
 
 ## Metody
 
@@ -20,9 +20,15 @@ Metody wykorzystane w projekcie to:
 - miary statystyczne jak współczynnik zmienności i odchylenie dziennych zmian
 - biblioteka matplotlib, która zwizualizowała dane za pomocą wykresów
 
-## Krótkie wnioski
+## Wyniki i wnioski
 
-Najbardziej zmienny okazał się dolar pod każdym z badanych względów. Jeżeli chodzi o dwie pozostałe waluty sprawa jest bardziej złożona, ponieważ zmienność euro i franka jako trend całego okresu była bardzo zbliżona, natomiast badając zmienność z dnia na dzień widzimy, że frank był znacznie bardziej zmienny pod tym względem. 
+| Waluta | Współczynnik zmienności | Odchylenie standardowe dziennych zmian |
+|--------|------------------------:|---------------------------------------:|
+| EUR    | 1,69%                   | 0,23%                                  |
+| USD    | **3,96%**               | **0,50%**                              |
+| CHF    | 1,68%                   | 0,36%                                  |
+
+Najbardziej zmienny okazał się dolar pod każdym z badanych względów. Jeżeli chodzi o dwie pozostałe waluty sprawa jest bardziej złożona, ponieważ współczynnik zmienności dla euro jak i franka jest niemal identyczny, natomiast badając odchylenie dziennych zmian widzimy, że frank był znacznie bardziej zmienny pod tym względem. 
 
 ![Procentowe zmiany kursów EUR, USD i CHF w 2026 roku](wykres_procent.png)
 
